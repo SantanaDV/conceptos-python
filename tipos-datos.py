@@ -26,7 +26,7 @@ print(f"Booleano: {booleano}, Tipo: {type(booleano)}")
 nulo = None
 print(f"NoneType: {nulo}, Tipo: {type(nulo)}")
 
-"""Podemos encadenar tipos de datos en un solo print"""
+# Podemos encadenar tipos de datos en un solo print
 
 print(f"Ejemplo combinado: {entero}, {flotante}, {cadena}, {booleano}, {nulo}")
 
